@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Satya Designers | Maggam Work & Tailoring, Rajamahendravaram</title>
+<meta name="description" content="Custom Maggam work, precision stitching and designer ethnic wear and custom fabric painting in Rajamahendravaram. Call or WhatsApp +91 96420 37973.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Mulish:wght@400;600;700&family=Noto+Serif+Telugu:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--maroon:#6B1D2F;--gold:#C9A24B;--bg:#FDF8F2;--text:#2B2B2B;--card:#fff;--head:#6B1D2F;--line:#c9a24b66;
+ --serif:'Cormorant Garamond',Georgia,serif;--sans:'Mulish',system-ui,sans-serif;--te:'Noto Serif Telugu',serif}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1d1316;--text:#f1e8df;--card:#2a1c20;--head:#e2c47c}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:400 1rem/1.7 var(--sans);background:var(--bg);color:var(--text)}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;color:var(--head)}
+h2{font-size:clamp(2rem,5vw,2.8rem);text-align:center}
+h3{font-size:1.55rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1100px,100% - 2.5rem);margin:auto}
+section{padding:5rem 0}
+.lead{text-align:center;max-width:36rem;margin:.6rem auto 2.5rem}
+header{position:sticky;top:0;z-index:5;background:var(--maroon);color:#FDF8F2;border-bottom:3px solid var(--gold);padding-top:env(safe-area-inset-top,0)}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:66px}
+.brand{font:700 1.6rem var(--serif);text-decoration:none;color:#FDF8F2}
+.brand span{font:600 .85rem var(--te);color:var(--gold);margin-left:.5rem}
+#links{display:flex;gap:1.6rem;list-style:none}
+#links a{text-decoration:none;font-weight:600;border-bottom:2px solid transparent;padding:.3rem 0;transition:.25s}
+#links a:hover{color:var(--gold);border-color:var(--gold)}
+#menu{display:none;background:none;border:1px solid var(--gold);color:#FDF8F2;border-radius:6px;padding:.4rem .8rem;font:600 .95rem var(--sans)}
+.hero{background:radial-gradient(circle,#c9a24b30 1.5px,transparent 2px) 0 0/26px 26px,var(--maroon);color:#FDF8F2;text-align:center;padding:4rem 0 5rem}
+.arch{max-width:760px;border:2px solid var(--gold);outline:2px dashed #c9a24b99;outline-offset:8px;border-radius:380px 380px 16px 16px;padding:5.5rem 1.5rem 3rem;background:var(--maroon)}
+.hero .te{font:600 1.3rem var(--te);color:var(--gold)}
+.hero h1{color:#FDF8F2;font-size:clamp(2.5rem,7vw,4.6rem);margin:.6rem auto 1rem;max-width:12ch}
+.hero p{max-width:32rem;margin:auto}
+.btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;padding:.85rem 1.8rem;border-radius:40px;border:2px solid var(--gold);font:700 1rem var(--sans);text-decoration:none;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px #0004}
+.gold{background:var(--gold);color:#2B1a10}
+.ghost{color:#FDF8F2}
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:160px 160px 14px 14px;padding:3.5rem 1.6rem 2rem;text-align:center;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px #6b1d2f26}
+.card h3{margin-bottom:.7rem}
+.card ul{list-style:none;margin-top:1rem;border-top:2px dashed var(--line);padding-top:1rem;font-weight:600}
+.why{background:var(--maroon);color:#FDF8F2}
+.why h2,.why h3{color:#FDF8F2}
+.why .grid{margin-top:2.5rem;text-align:center}
+.why .grid div{border-top:2px dashed var(--gold);padding-top:1.5rem}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start;margin-top:2.5rem}
+.contact p{margin-bottom:1rem}
+form{background:var(--card);padding:1.8rem;border-radius:16px;border:1px solid var(--line);display:grid;gap:1rem}
+label{font-weight:600;display:grid;gap:.3rem}
+input,select,textarea{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--gold);border-radius:8px;padding:.7rem;width:100%}
+footer{background:var(--maroon);color:#FDF8F2;text-align:center;border-top:3px solid var(--gold);padding:2rem 1rem calc(2rem + env(safe-area-inset-bottom,0px))}
+footer strong{font:700 1.5rem var(--serif);display:block;color:var(--gold)}
+@media (max-width:800px){
+ .grid,.contact{grid-template-columns:1fr}
+ #menu{display:block}
+ #links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--maroon);flex-direction:column;gap:.5rem;padding:1rem 1.25rem;border-bottom:3px solid var(--gold)}
+ #links.open{display:flex}
+ .brand span{display:none}
+}
+.zari{height:18px;background:repeating-linear-gradient(45deg,#0000 0 6px,#6b1d2f 6px 8px),repeating-linear-gradient(-45deg,#0000 0 6px,#6b1d2f 6px 8px),linear-gradient(#8a6a22,#f0d98c 45%,#b88d33 60%,#7a5a1a)}
+.hero,.why,footer{background:repeating-linear-gradient(0deg,#ffffff09 0 1px,#0000 1px 3px),repeating-linear-gradient(90deg,#00000018 0 1px,#0000 1px 3px),linear-gradient(115deg,#4a0f1e,#7d2538 35%,#5c1526 55%,#83293d 75%,#47101d)}
+.hero{padding:6rem 0}
+.arch{max-width:760px;border:0;outline:0;border-radius:0;background:none;padding:0}
+.card{border-radius:6px;padding:0 0 1.8rem;overflow:hidden;box-shadow:0 8px 24px #0000001a}
+.card .zari{margin-bottom:1.6rem}
+.card h3,.card p,.card ul{margin-left:1.4rem;margin-right:1.4rem}
+form{border-radius:6px}
+.btn{border-radius:6px}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.hero{padding:3rem 0}
+#stage{height:540px;cursor:grab;touch-action:pan-y}
+#stage:active{cursor:grabbing}
+#stage canvas{display:block}
+@media (max-width:800px){.split{grid-template-columns:minmax(0,1fr)}#stage{height:420px}}
+#services .grid{grid-template-columns:repeat(4,1fr)}
+@media (max-width:950px){#services .grid{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){#services .grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <nav class="wrap" aria-label="Main">
+  <a class="brand" href="#home">Satya Designers<span lang="te">సత్య డిజైనర్స్</span></a>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+  <ul id="links">
+   <li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#why">Why Us</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+ <div class="wrap split"><div class="arch">
+  <div class="te" lang="te">సత్య డిజైనర్స్</div>
+  <h1>Stitched for your special day</h1>
+  <p>Custom Maggam work and perfect stitching for brides, festivals and every celebration in between.</p>
+  <div class="btns">
+   <a class="btn gold" href="tel:+919642037973">Call Now</a>
+   <a class="btn ghost" href="https://wa.me/919642037973" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  </div>
+ </div>
+ <div id="stage" role="img" aria-label="3D model of a maroon and gold bridal lehenga. Drag to turn it."></div>
+ </div>
+</div>
+
+<div class="zari" aria-hidden="true"></div>
+
+<section id="services">
+ <div class="wrap">
+  <h2>Our Services</h2>
+  <p class="lead">Made to your measurements, your fabric and your occasion.</p>
+  <div class="grid">
+   <article class="card"><div class="zari"></div><h3>Maggam Work</h3><p>Hand embroidery that turns a blouse into the centre of your look.</p><ul><li>Bridal blouses</li><li>Festive blouses</li></ul></article>
+   <article class="card"><div class="zari"></div><h3>Custom Stitching</h3><p>Careful measuring and clean finishing for a comfortable fit.</p><ul><li>Blouses and lehengas</li></ul></article>
+   <article class="card"><div class="zari"></div><h3>Designer Dresses</h3><p>Bring an idea or a photo and we will shape it around you.</p><ul><li>Designer dresses</li><li>Ethnic wear</li></ul></article>
+   <article class="card"><div class="zari"></div><h3>Fabric Painting</h3><p>Customised hand-painted designs on any clothes, made to your idea.</p><ul><li>Sarees and blouses</li><li>Dresses and any other clothing</li></ul></article>
+  </div>
+ </div>
+</section>
+
+<section id="why" class="why">
+ <div class="wrap">
+  <h2>Why Choose Us</h2>
+  <div class="grid">
+   <div><h3>Perfect Fitting</h3><p>Measurements taken with care, so your outfit sits just right.</p></div>
+   <div><h3>Handcrafted Detailing</h3><p>Threads, beads and zari placed by hand to suit your design.</p></div>
+   <div><h3>On-Time Delivery</h3><p>We agree a date with you, keeping your function in mind.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="wrap">
+  <h2>Visit or Message Us</h2>
+  <div class="contact">
+   <div>
+    <p><strong>Phone:</strong> <a href="tel:+919642037973">+91 96420 37973</a></p>
+    <p><strong>WhatsApp:</strong> <a href="https://wa.me/919642037973" target="_blank" rel="noopener">Message us directly</a></p>
+    <!-- EDIT: add your shop's street address and timings below -->
+    <p><strong>Location:</strong> Rajamahendravaram, Andhra Pradesh</p>
+    <p>For bridal orders, message us early so there is time for embroidery and fitting.</p>
+   </div>
+   <form id="inquiry">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Phone number<input name="phone" type="tel" required autocomplete="tel"></label>
+    <label>Service<select name="service"><option>Maggam Work</option><option>Custom Stitching</option><option>Designer Dress</option><option>Fabric Painting</option></select></label>
+    <label>Message<textarea name="msg" rows="3" placeholder="Occasion, date needed, design ideas"></textarea></label>
+    <button class="btn gold" type="submit">Send on WhatsApp</button>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><strong>Satya Designers</strong><span lang="te">సత్య డిజైనర్స్</span><p>© <span id="year">2026</span> Satya Designers, Rajamahendravaram. All rights reserved.</p></footer>
+
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('links');
+function setMenu(open){links.classList.toggle('open',open);menu.setAttribute('aria-expanded',open)}
+menu.onclick=()=>setMenu(!links.classList.contains('open'));
+links.onclick=e=>{if(e.target.tagName==='A')setMenu(false)};
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('inquiry').onsubmit=e=>{
+ e.preventDefault();
+ const d=new FormData(e.target);
+ const text=`Hello Satya Designers,\nName: ${d.get('name')}\nPhone: ${d.get('phone')}\nService: ${d.get('service')}\nMessage: ${d.get('msg')}`;
+ window.open('https://wa.me/919642037973?text='+encodeURIComponent(text),'_blank');
+};
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(()=>{
+const box=document.getElementById('stage');
+let r;
+try{r=new THREE.WebGLRenderer({antialias:true,alpha:true})}catch(e){box.style.display='none';return}
+r.setPixelRatio(Math.min(devicePixelRatio,2));box.appendChild(r.domElement);
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,.1,100),g=new THREE.Group();
+cam.position.set(0,.5,10.5);cam.lookAt(0,0,0);scene.add(g);
+scene.add(new THREE.HemisphereLight(0xfff2e0,0x3a1a20,.85));
+const sun=new THREE.DirectionalLight(0xffffff,.75);sun.position.set(3,4,5);scene.add(sun);
+const rim=new THREE.DirectionalLight(0xffd27a,.6);rim.position.set(-4,2,-3);scene.add(rim);
+
+// woven fabric with zari border and small motifs
+function fabric(base,border){
+ const c=document.createElement('canvas');c.width=c.height=1024;const x=c.getContext('2d');
+ x.fillStyle=base;x.fillRect(0,0,1024,1024);
+ for(let i=0;i<1024;i+=4){x.fillStyle='#ffffff10';x.fillRect(i,0,1,1024);x.fillStyle='#00000018';x.fillRect(0,i,1024,1)}
+ x.fillStyle='#e3bd5c';
+ for(let row=0;row<11;row++)for(let col=0;col<16;col++){
+  const px=col*64+(row%2)*32,py=40+row*(border?70:92);
+  for(let k=0;k<6;k++){x.beginPath();x.arc(px+Math.cos(k*1.047)*8,py+Math.sin(k*1.047)*8,3,0,7);x.fill()}
+ }
+ if(border){
+  x.fillStyle='#b98f35';x.fillRect(0,824,1024,200);
+  x.fillStyle=base;x.fillRect(0,844,1024,8);x.fillRect(0,992,1024,8);
+  x.strokeStyle='#fbe7a6';x.lineWidth=6;
+  for(let i=32;i<1024;i+=64){x.beginPath();x.moveTo(i,870);x.quadraticCurveTo(i+34,920,i,975);x.quadraticCurveTo(i-34,920,i,870);x.stroke()}
+ }
+ const t=new THREE.CanvasTexture(c);t.anisotropy=8;return t;
+}
+const silk=o=>new THREE.MeshStandardMaterial(Object.assign({roughness:.45,metalness:.25,side:THREE.DoubleSide},o));
+const gold=silk({color:0xd4ad50,metalness:.65,roughness:.3});
+function lathe(pts,mat,pleat,depth){
+ const curve=new THREE.SplineCurve(pts.map(p=>new THREE.Vector2(p[0],p[1])));
+ const geo=new THREE.LatheGeometry(curve.getSpacedPoints(60),160),v=geo.attributes.position;
+ for(let i=0;i<v.count;i++){
+  const x=v.getX(i),y=v.getY(i),z=v.getZ(i);
+  const f=1+(pleat?.055*Math.sin(Math.atan2(x,z)*28)*Math.min(1,(.2-y)/1.5):0);
+  v.setXYZ(i,x*f,y,z*f*(depth||1));
+ }
+ geo.computeVertexNormals();const m=new THREE.Mesh(geo,mat);g.add(m);return m;
+}
+function ring(rad,y,t,depth){const m=new THREE.Mesh(new THREE.TorusGeometry(rad,t,12,120),gold);m.rotation.x=Math.PI/2;m.position.y=y;m.scale.y=depth||1;g.add(m)}
+
+lathe([[1.95,-2.7],[1.55,-1.9],[1.05,-.9],[.68,-.1],[.5,.3]],silk({map:fabric('#7a1630',true)}),true);
+ring(.51,.3,.06);
+lathe([[.42,.3],[.4,.65]],silk({color:0xc99b78,metalness:0,roughness:.8}),false,.75); // midriff of the dress form
+lathe([[.43,.65],[.52,1],[.66,1.35],[.68,1.62],[.55,1.88],[.24,2.02]],silk({map:fabric('#5c0f24',false)}),false,.66);
+ring(.435,.66,.04,.75);ring(.25,2.02,.035,.66);
+for(const side of [-1,1]){
+ const sl=new THREE.Mesh(new THREE.CylinderGeometry(.17,.14,.55,32,1,true),silk({color:0x5c0f24}));
+ sl.position.set(side*.7,1.55,0);sl.rotation.z=side*.45;g.add(sl);
+ const cuff=new THREE.Mesh(new THREE.TorusGeometry(.14,.035,10,40),gold);
+ cuff.position.set(side*.817,1.307,0);cuff.rotation.set(Math.PI/2,side*.45,0);g.add(cuff);
+}
+// dupatta across one shoulder
+const path=new THREE.CatmullRomCurve3([[.75,-1.6,1.3],[.45,-.3,.85],[0,.8,.55],[-.45,1.8,.4],[-.6,2,0],[-.55,1.4,-.5],[-.8,0,-.9],[-1,-1.4,-1.5]].map(p=>new THREE.Vector3(...p)));
+const drape=new THREE.TubeGeometry(path,80,.16,12,false);g.add(new THREE.Mesh(drape,silk({color:0xc9a24b,transparent:true,opacity:.88})));
+// stand
+lathe([[.12,2],[.11,2.25]],gold);
+const knob=new THREE.Mesh(new THREE.SphereGeometry(.16,32,16),gold);knob.position.y=2.35;g.add(knob);
+const base=new THREE.Mesh(new THREE.CylinderGeometry(2.1,2.2,.12,80),silk({color:0x2a0a12}));base.position.y=-2.8;g.add(base);
+ring(2.15,-2.74,.025);
+
+function size(){const w=box.clientWidth,h=box.clientHeight;r.setSize(w,h);cam.aspect=w/h;cam.position.z=Math.max(10.5,8/cam.aspect);cam.updateProjectionMatrix()}
+size();addEventListener('resize',size);
+let drag=false,last=0;const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+box.onpointerdown=e=>{drag=true;last=e.clientX;box.setPointerCapture(e.pointerId)};
+box.onpointermove=e=>{if(drag){g.rotation.y+=(e.clientX-last)*.01;last=e.clientX}};
+box.onpointerup=box.onpointercancel=()=>drag=false;
+(function loop(){requestAnimationFrame(loop);if(!drag&&!still)g.rotation.y+=.005;r.render(scene,cam)})();
+})();
+</script>
+</body>
+</html>
